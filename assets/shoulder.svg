@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 363" fill="none">
+  <defs>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#bedaff"/><stop offset="1" stop-color="#edf5ff"/>
+    </linearGradient>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(35)">
+      <rect width="5" height="5" fill="#e7f1ff"/>
+      <path d="M0 0V5" stroke="#a5c2e7" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <g stroke="#95abc9" stroke-dasharray="4 4">
+    <path d="M62 43V295M207 45V292M381 44V292M526 44V292"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#405572" text-anchor="middle">
+    <text x="62" y="31">Bearing</text><text x="207" y="31">Pinion</text><text x="381" y="31">64T gear</text><text x="526" y="31">Bearing</text>
+    <text x="62" y="317">0</text><text x="207" y="317">5</text><text x="381" y="317">11</text><text x="526" y="317">16</text>
+    <text x="294" y="345">Distance from left bearing (in)</text>
+  </g>
+  <g stroke="#2b5185" stroke-width="1.35" fill="url(#hatch)">
+    <path d="M47 50h30v60H47zM511 50h30v60h-30zM185.25 45h43.5v70h-43.5zM359.25 42h43.5v76h-43.5z"/>
+    <path d="M32 63H77V58H228.75V53H359.25V58H511V63H556V97H511V102H359.25V107H228.75V102H77V97H32Z" fill="#fbfdff"/>
+    <path d="M77 58v44M228.75 56v48M359.25 56v48M511 58v44"/>
+    <path stroke-dasharray="15 4 2 4" stroke-width=".95" d="M19 80H569"/>
+  </g>
+  <path d="M62 292L69.25 285.88L76.5 279.75L83.75 273.63L91 267.51L98.25 261.39L105.5 255.26L112.75 249.14L120 243.02L127.25 236.9L134.5 230.77L141.75 224.65L149 218.53L156.25 212.41L163.5 206.28L170.75 200.16L178 194.04L185.25 187.92L192.5 181.79L199.75 175.67L207 169.55L214.25 173.12L221.5 176.68L228.75 180.24L236 183.79L243.25 187.33L250.5 190.87L257.75 194.39L265 197.91L272.25 201.42L279.5 204.91L286.75 208.39L294 211.86L301.25 215.31L308.5 218.73L315.75 222.14L323 225.52L330.25 228.86L337.5 232.18L344.75 235.45L352 238.67L359.25 241.83L366.5 244.91L373.75 247.91L381 250.81L388.25 252.87L395.5 254.93L402.75 256.99L410 259.05L417.25 261.11L424.5 263.17L431.75 265.23L439 267.29L446.25 269.35L453.5 271.41L460.75 273.46L468 275.52L475.25 277.58L482.5 279.64L489.75 281.7L497 283.76L504.25 285.82L511.5 287.88L518.75 289.94L526 292Z" fill="url(#area)"/>
+  <path d="M62 292L69.25 285.88L76.5 279.75L83.75 273.63L91 267.51L98.25 261.39L105.5 255.26L112.75 249.14L120 243.02L127.25 236.9L134.5 230.77L141.75 224.65L149 218.53L156.25 212.41L163.5 206.28L170.75 200.16L178 194.04L185.25 187.92L192.5 181.79L199.75 175.67L207 169.55L214.25 173.12L221.5 176.68L228.75 180.24L236 183.79L243.25 187.33L250.5 190.87L257.75 194.39L265 197.91L272.25 201.42L279.5 204.91L286.75 208.39L294 211.86L301.25 215.31L308.5 218.73L315.75 222.14L323 225.52L330.25 228.86L337.5 232.18L344.75 235.45L352 238.67L359.25 241.83L366.5 244.91L373.75 247.91L381 250.81L388.25 252.87L395.5 254.93L402.75 256.99L410 259.05L417.25 261.11L424.5 263.17L431.75 265.23L439 267.29L446.25 269.35L453.5 271.41L460.75 273.46L468 275.52L475.25 277.58L482.5 279.64L489.75 281.7L497 283.76L504.25 285.82L511.5 287.88L518.75 289.94L526 292" stroke-width="2.7" stroke="#244c83"/>
+  <path d="M48 292H540" stroke="#829cbf"/>
+  <path d="M228.75 105V292" stroke="#165dc5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M228.75 180.2L276 140H300" stroke="#165dc5" stroke-width="1.5"/>
+  <g fill="#165dc5" font-family="Arial,sans-serif" font-size="17" font-weight="bold">
+    <circle cx="228.75" cy="102" r="5"/>
+    <circle cx="228.75" cy="180.2" r="6" stroke="white" stroke-width="2"/>
+    <text x="309" y="147">Shoulder at 5.75 in</text>
+  </g>
+  <text x="309" y="171" font-family="Arial,sans-serif" font-size="16" fill="#405572">1,927 lbf·in</text>
+</svg>
